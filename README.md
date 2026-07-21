@@ -4,4 +4,4 @@ This project is made by these technologies:
 
 Java script
 
-## [Live Version] file:///C:/Users/usrr/Desktop/project/index.html
+## [Live Version](https://github.com/rezaostadzadeh/Project-Rock-Paper-Scissors.git')
