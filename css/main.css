@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  background: #1b1f24;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.03) 0%, transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.03) 0%, transparent 40%);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #f4f1ea;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #f4f1ea;
+  text-align: center;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #e8622c;
+  margin: 0.6rem auto 0;
+  border-radius: 4px;
+}
+
+.buttons-row,
+body {
+  --rock: #8a94a6;
+  --paper: #e8c86e;
+  --scissors: #e8622c;
+}
+
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 1rem 1.8rem;
+  margin: 0 0.5rem;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  color: #1b1f24;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.2s ease;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 0 rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+#rock {
+  background: var(--rock);
+}
+
+#paper {
+  background: var(--paper);
+}
+
+#scissors {
+  background: var(--scissors);
+  color: #f4f1ea;
+}
+
+.resultDiv {
+  min-height: 1.6em;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  min-width: 280px;
+}
+
+.scoreDiv {
+  font-family: "Courier New", monospace;
+  font-size: 1.3rem;
+  letter-spacing: 0.03em;
+  background: #0f1216;
+  color: #6ee7a8;
+  padding: 0.7rem 1.6rem;
+  border-radius: 8px;
+  border: 2px solid rgba(110, 231, 168, 0.3);
+  box-shadow: inset 0 0 12px rgba(110, 231, 168, 0.08);
+}
+
+@media (max-width: 480px) {
+  button {
+    padding: 0.85rem 1.2rem;
+    font-size: 0.9rem;
+    margin: 0.3rem;
+  }
+}
